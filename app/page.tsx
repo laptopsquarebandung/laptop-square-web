@@ -4,6 +4,7 @@ import { useEffect, useState, useMemo, useRef } from "react";
 import { supabase } from "../lib/supabase";
 import { Product, UsageCategory } from "../lib/types";
 import { parseSpecs } from "../lib/specsParser";
+import { ACER_TRANSPARENT_IMAGES } from "../lib/acerImages";
 import HeroWebGLCanvas from "../components/HeroWebGLCanvas";
 import WireframeChassisCanvas from "../components/WireframeChassisCanvas";
 import {
@@ -230,20 +231,9 @@ export default function Home() {
 
   const visibleProducts = filteredProducts.slice(0, showCount);
 
-  const LOCAL_PRODUCT_IMAGES: Record<string, string> = {
-    "acer-pm161qj-hdmi-type-c15-6-ips-fhd-portable-speaker-vesa": "/images/acer/acer-pm161qj-hdmi-type-c15-6-ips-fhd-portable-speaker-vesa.jpg",
-    "acer-nitro-vg270u-z2-27-2k-qhd-275hz-non-ergo-no-speaker": "/images/acer/acer-nitro-vg270u-z2-27-2k-qhd-275hz-non-ergo-no-speaker.png",
-    "acer-nitro-vg240y-w5-24in-260hz": "/images/acer/acer-nitro-vg240y-w5-24in-260hz.png",
-    "acer-nitro-xf253qz1-24-5-in-250h": "/images/acer/acer-nitro-xf253qz1-24-5-in-250h.webp",
-    "acer-ek241y-p6-vga-hdmi-23-8-ips-fhd-e2e-1ms-144hz": "/images/acer/acer-ek241y-p6-vga-hdmi-23-8-ips-fhd-e2e-1ms-144hz.jpg",
-    "acer-tmp40": "/images/acer/acer-tmp40.png",
-    "acer-anv16s-71-70xh": "/images/acer/acer-anv16s-71-70xh.webp",
-    "acer-sf14-51-583l": "/images/acer/acer-sf14-51-583l.jpg",
-  };
-
   const getProductImage = (product: Product) => {
-    if (product.slug && LOCAL_PRODUCT_IMAGES[product.slug]) {
-      return LOCAL_PRODUCT_IMAGES[product.slug];
+    if (product.slug && ACER_TRANSPARENT_IMAGES[product.slug]) {
+      return ACER_TRANSPARENT_IMAGES[product.slug];
     }
     if (product.image_url && !product.image_url.includes("placeholder")) {
       return product.image_url;
