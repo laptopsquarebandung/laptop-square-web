@@ -4,7 +4,7 @@ import { useEffect, useState, useMemo, useRef } from "react";
 import { supabase } from "../lib/supabase";
 import { Product, UsageCategory } from "../lib/types";
 import { parseSpecs } from "../lib/specsParser";
-import { ACER_TRANSPARENT_IMAGES } from "../lib/acerImages";
+import { LOCAL_PRODUCT_IMAGES } from "../lib/localProductImages";
 import HeroWebGLCanvas from "../components/HeroWebGLCanvas";
 import WireframeChassisCanvas from "../components/WireframeChassisCanvas";
 import {
@@ -232,8 +232,8 @@ export default function Home() {
   const visibleProducts = filteredProducts.slice(0, showCount);
 
   const getProductImage = (product: Product) => {
-    if (product.slug && ACER_TRANSPARENT_IMAGES[product.slug]) {
-      return ACER_TRANSPARENT_IMAGES[product.slug];
+    if (product.slug && LOCAL_PRODUCT_IMAGES[product.slug]) {
+      return LOCAL_PRODUCT_IMAGES[product.slug];
     }
     if (product.image_url && !product.image_url.includes("placeholder")) {
       return product.image_url;
