@@ -7,6 +7,7 @@ import { parseSpecs } from "../lib/specsParser";
 import { LOCAL_PRODUCT_IMAGES } from "../lib/localProductImages";
 import HeroWebGLCanvas from "../components/HeroWebGLCanvas";
 import WireframeChassisCanvas from "../components/WireframeChassisCanvas";
+import SnowfallCanvas from "../components/SnowfallCanvas";
 import {
   Search,
   X,
@@ -332,6 +333,8 @@ export default function Home() {
     <div className="min-h-screen flex flex-col relative selection:bg-[var(--accent)] selection:text-white">
       {/* Subtle architectural dot grain overlay */}
       <div className="bg-grain-overlay" />
+      {/* Gentle Christmas & New Year snowfall */}
+      <SnowfallCanvas isDark={isDark} />
 
       {/* 1. FIXED ARCHITECTURAL HEADER (64px) */}
       <header
@@ -360,6 +363,15 @@ export default function Home() {
               }}
             >
               BEC·H16
+            </span>
+            <span
+              className="hidden sm:inline-block font-mono-tabular text-[10px] font-bold px-2 py-0.5 rounded"
+              style={{
+                backgroundColor: "var(--accent)",
+                color: "var(--accent-text)",
+              }}
+            >
+              🎄 NATAL &amp; TAHUN BARU
             </span>
           </button>
 
@@ -448,23 +460,23 @@ export default function Home() {
             {/* Hero Left Copy */}
             <div className="lg:col-span-6 flex flex-col gap-5">
               <div
-                className="font-mono-tabular text-[13px] font-medium tracking-tight"
+                className="font-mono-tabular text-[13px] font-medium tracking-tight flex items-center gap-2"
                 style={{ color: "var(--accent)" }}
               >
-                laptopsquare.online · Istana BEC Lt. 1 Blok H16
+                <span>✦ Christmas &amp; New Year Sale 2027 · Istana BEC Lt. 1 Blok H16</span>
               </div>
 
               <h1 className="text-4xl sm:text-6xl font-bold tracking-[-0.035em] leading-[1.04]">
-                Presisi untuk setiap karya.
+                Karya baru di tahun baru.
               </h1>
 
               <p
                 className="text-base sm:text-lg leading-relaxed max-w-xl"
                 style={{ color: "var(--text-secondary)" }}
               >
-                Kurasi laptop flagship, workstation kreatif, gaming RTX, dan ultrabook
-                generasi terbaru—dikalibrasi untuk kecepatan tinggi dengan garansi resmi
-                Indonesia &amp; pengiriman berasuransi.
+                Rayakan Natal &amp; Tahun Baru 2027 dengan harga spesial Christmas
+                Promo—kurasi laptop flagship, gaming RTX, dan ultrabook bergaransi resmi
+                Indonesia dengan pengiriman berasuransi.
               </p>
 
               <div className="flex flex-wrap items-center gap-3 pt-2">
@@ -500,13 +512,13 @@ export default function Home() {
                   color: "var(--text-secondary)",
                 }}
               >
+                <span>🎄 Harga Christmas Promo</span>
+                <span>·</span>
                 <span>Garansi Resmi 2 Tahun</span>
                 <span>·</span>
                 <span>Toko Fisik BEC Bandung</span>
                 <span>·</span>
                 <span>Cicilan 0%</span>
-                <span>·</span>
-                <span>4.9★ Google Reviews</span>
               </div>
             </div>
 
@@ -1617,7 +1629,7 @@ export default function Home() {
             >
               {isDark ? "Ganti ke Mode Terang" : "Ganti ke Mode Gelap"}
             </button>
-            <span className="font-mono-tabular">© 2026 LaptopSquare</span>
+            <span className="font-mono-tabular">© 2026–2027 LaptopSquare · Selamat Natal &amp; Tahun Baru</span>
           </div>
         </div>
       </footer>

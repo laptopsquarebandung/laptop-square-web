@@ -99,9 +99,9 @@ export default function HeroWebGLCanvas({ isDark }: HeroWebGLCanvasProps) {
         float dist = length(p - m);
         float mouseGlow = exp(-dist * dist * 2.1);
 
-        vec3 baseColor = u_isDark > 0.5 ? vec3(0.043, 0.051, 0.067) : vec3(0.965, 0.969, 0.976);
-        vec3 lineColor = u_isDark > 0.5 ? vec3(0.23, 0.51, 0.96) : vec3(0.11, 0.31, 0.85);
-        vec3 gridColor = u_isDark > 0.5 ? vec3(0.95, 0.95, 0.98) : vec3(0.07, 0.08, 0.1);
+        vec3 baseColor = u_isDark > 0.5 ? vec3(0.031, 0.051, 0.043) : vec3(0.984, 0.980, 0.973);
+        vec3 lineColor = u_isDark > 0.5 ? vec3(0.88, 0.68, 0.22) : vec3(0.72, 0.11, 0.11);
+        vec3 gridColor = u_isDark > 0.5 ? vec3(0.95, 0.95, 0.92) : vec3(0.08, 0.07, 0.06);
 
         float lineAlpha = (u_isDark > 0.5 ? 0.16 : 0.075) + mouseGlow * 0.12;
         float gridAlpha = (u_isDark > 0.5 ? 0.035 : 0.025) + mouseGlow * 0.03;

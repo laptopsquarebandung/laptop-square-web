@@ -126,7 +126,7 @@ export default function WireframeChassisCanvas({ isDark }: WireframeChassisCanva
         const strokeMuted = isDarkRef.current
           ? "rgba(241, 243, 246, 0.28)"
           : "rgba(17, 19, 24, 0.28)";
-        const strokeAccent = isDarkRef.current ? "#3b82f6" : "#1d4ed8";
+        const strokeAccent = isDarkRef.current ? "#fbbf24" : "#b91c1c";
 
         drawPoly(baseBottom, w, h, strokeMuted, 1);
         drawPoly(baseDeck, w, h, strokeMuted, 1.3);
