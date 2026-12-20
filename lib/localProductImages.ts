@@ -207,5 +207,6 @@ export const LOCAL_PRODUCT_IMAGES: Record<string, string> = {
   "msi-cyborg-15-max-c13wfo-694idy": "/images/products/msi-cyborg-15-max-c13wfo-694idy.png",
   "hp-omnibook-5-ng-ai-pc-14-hm0312au-meteor-silver": "/images/products/hp-omnibook-5-ng-ai-pc-14-hm0312au-meteor-silver.png",
   "hp-omnibook-5-ng-ai-pc-14-hm0315au-starlit-blue": "/images/products/hp-omnibook-5-ng-ai-pc-14-hm0315au-starlit-blue.png",
-  "lenovo-loq-83sc003did-luna-grey-essential": "/images/products/lenovo-loq-83sc003did-luna-grey-essential.png"
+  "lenovo-loq-83sc003did-luna-grey-essential": "/images/products/lenovo-loq-83sc003did-luna-grey-essential.png",
+  "msi-modern-13-f1mog-086id": "/images/products/msi-modern-13-f1mog-086id.png"
 };
