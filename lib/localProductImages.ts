@@ -208,5 +208,18 @@ export const LOCAL_PRODUCT_IMAGES: Record<string, string> = {
   "hp-omnibook-5-ng-ai-pc-14-hm0312au-meteor-silver": "/images/products/hp-omnibook-5-ng-ai-pc-14-hm0312au-meteor-silver.png",
   "hp-omnibook-5-ng-ai-pc-14-hm0315au-starlit-blue": "/images/products/hp-omnibook-5-ng-ai-pc-14-hm0315au-starlit-blue.png",
   "lenovo-loq-83sc003did-luna-grey-essential": "/images/products/lenovo-loq-83sc003did-luna-grey-essential.png",
-  "msi-modern-13-f1mog-086id": "/images/products/msi-modern-13-f1mog-086id.png"
+  "msi-modern-13-f1mog-086id": "/images/products/msi-modern-13-f1mog-086id.png",
+  "lenovo-legion-5-83vk00axid-eclipse-black": "/images/products/lenovo-legion-5-83vk00axid-eclipse-black.png",
+  "lenovo-ips3-83rq009qid-jelly-mint-1mid-grey-92id-breeze-mouse-1nid-blue": "/images/products/lenovo-ips3-83rq009qid-jelly-mint-1mid-grey-92id-breeze-mouse-1nid-blue.png",
+  "lenovo-ip5-2in1-83ug005did-luna-grey": "/images/products/lenovo-ip5-2in1-83ug005did-luna-grey.png",
+  "lenovo-ips3-83rq009tid-blue-9uid-jelly-mint-9sid-grey-9rid-breeze-mouse": "/images/products/lenovo-ips3-83rq009tid-blue-9uid-jelly-mint-9sid-grey-9rid-breeze-mouse.png",
+  "lenovo-loq-83dv01g5id-luna-grey": "/images/products/lenovo-loq-83dv01g5id-luna-grey.png",
+  "acer-sfe14-i51-79b1-swift-edge-aurora-white": "/images/acer/acer-sfe14-i51-58ra-swift-edge-aurora-white.png",
+  "acer-phn16-i31-76lt": "/images/acer/acer-phn16s-71-78uq.png",
+  "acer-phn16-i31-72hc": "/images/acer/acer-phn16s-71-78uq.png",
+  "acer-phn16-i31-76bz": "/images/acer/acer-phn16s-71-78uq.png",
+  "acer-anv16-i12-56rs": "/images/acer/acer-anv16s-71-70xh.png",
+  "acer-al14-72p-768y-silver": "/images/acer/acer-al14-44p-r1xh-silver.png",
+  "acer-ag14-i51m-5q41-steel-grey": "/images/acer/acer-a14-51m-70c1-steel-gray.png",
+  "acer-asp14-52n-55pj": "/images/acer/acer-ag14-72p-50c7-silver.png"
 };
