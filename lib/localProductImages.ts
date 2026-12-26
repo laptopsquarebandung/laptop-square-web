@@ -221,5 +221,8 @@ export const LOCAL_PRODUCT_IMAGES: Record<string, string> = {
   "acer-anv16-i12-56rs": "/images/acer/acer-anv16s-71-70xh.png",
   "acer-al14-72p-768y-silver": "/images/acer/acer-al14-44p-r1xh-silver.png",
   "acer-ag14-i51m-5q41-steel-grey": "/images/acer/acer-a14-51m-70c1-steel-gray.png",
-  "acer-asp14-52n-55pj": "/images/acer/acer-ag14-72p-50c7-silver.png"
+  "acer-asp14-52n-55pj": "/images/acer/acer-ag14-72p-50c7-silver.png",
+  "hp-hyperx-omen-16-ap1990ax-riot-blue": "/images/products/hp-hyperx-omen-16-ap1990ax-riot-blue.png",
+  "hp-omnibook-3-ai-pc-14-ht0557tu-glacier-silver": "/images/products/hp-omnibook-3-ai-pc-14-ht0557tu-glacier-silver.png",
+  "hp-hyperx-omen-16-ap1888ax-riot-blue": "/images/products/hp-hyperx-omen-16-ap1888ax-riot-blue.png"
 };
